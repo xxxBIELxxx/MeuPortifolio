@@ -1,0 +1,12 @@
+# Backend
+back_end/.env
+back_end/venv/
+back_end/__pycache__/
+back_end/*.pyc
+# banco de dados local
+back_end/db.sqlite3    
+
+# Frontend
+front_end/node_modules/
+front_end/dist/
+front_end/.env
